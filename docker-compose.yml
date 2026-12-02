@@ -1,0 +1,56 @@
+
+services:
+
+  # -----------------------------
+  # ARIZE PHOENIX
+  # -----------------------------
+  phoenix:
+    image: arizephoenix/phoenix:latest
+    container_name: phoenix
+    ports:
+      - "6006:6006"
+    environment:
+      PHOENIX_WORKING_DIR: /phoenix
+      PHOENIX_ENABLE_AUTH: "false"
+    volumes:
+      - phoenix_data:/phoenix
+    restart: unless-stopped
+
+  # -----------------------------
+  # FASTAPI BACKEND
+  # -----------------------------
+  backend:
+    build: .
+    container_name: phoenix-mini-rag-backend
+    command: uvicorn backend.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    environment:
+      PHOENIX_ENDPOINT: http://phoenix:6006/v1/traces
+      OLLAMA_HOST: http://host.docker.internal:11434
+    volumes:
+      - ./chroma_db:/app/chroma_db
+    depends_on:
+      - phoenix
+    restart: unless-stopped
+
+  # -----------------------------
+  # STREAMLIT FRONTEND
+  # -----------------------------
+  frontend:
+    build: .
+    container_name: phoenix-mini-rag-frontend
+    command: streamlit run frontend/app.py --server.address=0.0.0.0 --server.port=8501
+    ports:
+      - "8501:8501"
+    environment:
+      API_URL: http://backend:8000/ask
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+# -----------------------------
+# PERSISTENT PHOENIX STORAGE
+# -----------------------------
+volumes:
+  phoenix_data:

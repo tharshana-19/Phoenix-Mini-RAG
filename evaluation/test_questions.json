@@ -1,0 +1,43 @@
+
+[
+  {
+    "question": "What is Generative AI?",
+    "ground_truth": "Generative AI refers to models that learn patterns from training data and use those patterns to generate new content such as text, images, audio, code, and video."
+  },
+  {
+    "question": "What is the relationship between AI, ML, and Deep Learning?",
+    "ground_truth": "Artificial Intelligence is the broad field of building systems that perform tasks associated with human intelligence. Machine Learning is a branch of AI in which systems learn patterns from data. Deep Learning uses neural networks with multiple layers to learn increasingly complex representations."
+  },
+  {
+    "question": "How does an LLM generate text?",
+    "ground_truth": "An LLM is trained on large amounts of text to model language patterns. During generation, it predicts likely next tokens based on the preceding context."
+  },
+  {
+    "question": "What are embeddings and how does semantic search work?",
+    "ground_truth": "An embedding is a numerical vector representing information such as text. Texts with related meanings may have vectors that are close in vector space. Semantic search embeds a query and compares it with document embeddings to retrieve relevant passages."
+  },
+  {
+    "question": "Explain the typical Retrieval-Augmented Generation pipeline.",
+    "ground_truth": "RAG combines information retrieval with language generation. The pipeline loads documents, extracts text, splits it into chunks, creates embeddings, retrieves relevant chunks for a question, and passes those chunks to an LLM as context. The model then generates an answer grounded in that context."
+  },
+  {
+    "question": "Why is overlap used in chunking?",
+    "ground_truth": "Overlap repeats a portion of text between adjacent chunks, helping preserve context across chunk boundaries."
+  },
+  {
+    "question": "Are retrieval similarity scores probabilities?",
+    "ground_truth": "No. Similarity scores are not probabilities or percentages unless explicitly calibrated."
+  },
+  {
+    "question": "What should a grounded RAG system do when retrieved context does not contain the answer?",
+    "ground_truth": "It should state that there is insufficient information rather than provide an unsupported answer."
+  },
+  {
+    "question": "Why is a fixed evaluation test set useful?",
+    "ground_truth": "A fixed test set makes it possible to compare changes consistently. RAG evaluation can test whether retrieval returns relevant passages, whether answers are supported by those passages, and whether missing-information questions are handled safely."
+  },
+  {
+    "question": "Which company developed Qwen3?",
+    "ground_truth": "The document does not contain enough information to answer this question."
+  }
+]

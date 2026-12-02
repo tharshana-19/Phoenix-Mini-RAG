@@ -1,0 +1,92 @@
+[
+    {
+        "question": "What is Generative AI?",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8395947305484269,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What is the relationship between AI, ML, and Deep Learning?",
+        "scores": {
+            "faithfulness": 0.75,
+            "answer_relevancy": 0.96470753681858,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "How does an LLM generate text?",
+        "scores": {
+            "faithfulness": 0.75,
+            "answer_relevancy": 0.9999999999999996,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What are embeddings and how does semantic search work?",
+        "scores": {
+            "faithfulness": 0.8571428571428571,
+            "answer_relevancy": 0.9721492169142903,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "Explain the typical Retrieval-Augmented Generation pipeline.",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8478498714972477,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "Why is overlap used in chunking?",
+        "scores": {
+            "faithfulness": 0.6666666666666666,
+            "answer_relevancy": 0.8666147987060663,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "Are retrieval similarity scores probabilities?",
+        "scores": {
+            "faithfulness": 0.8,
+            "answer_relevancy": 0.9999999999999991,
+            "context_precision": 0.9999999999,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "What should a grounded RAG system do when retrieved context does not contain the answer?",
+        "scores": {
+            "faithfulness": 0.5,
+            "answer_relevancy": 0.9838549828426576,
+            "context_precision": 0.99999999995,
+            "context_recall": 0.3333333333333333
+        }
+    },
+    {
+        "question": "Why is a fixed evaluation test set useful?",
+        "scores": {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.8170279150922997,
+            "context_precision": 0.99999999995,
+            "context_recall": 1.0
+        }
+    },
+    {
+        "question": "Which company developed Qwen3?",
+        "scores": {
+            "faithfulness": 0.0,
+            "answer_relevancy": 0.0,
+            "context_precision": 0.0,
+            "context_recall": 0.0
+        }
+    }
+]

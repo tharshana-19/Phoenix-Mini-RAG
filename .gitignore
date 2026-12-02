@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Vector database
+chroma_db/
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+tmp/
+
+# Phoenix local data
+phoenix_data/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local backup and source documents
+frontend/app_backup.py
+documents/*.pdf
